@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>LuggageLink - Luggage Registration</title>
+</head>
+<body>
+
+    <h1>Luggage Management</h1>
+
+    <h2>Register Passenger Luggage</h2>
+
+    <form action="LuggageServlet" method="post">
+
+        <label>Passenger ID:</label>
+        <input type="number" name="passengerId" required>
+        <br><br>
+
+        <label>Luggage Tag ID:</label>
+        <input type="text" name="tagId" required>
+        <br><br>
+
+        <label>Luggage Description:</label>
+        <textarea name="description"></textarea>
+        <br><br>
+
+        <button type="submit">Register Luggage</button>
+
+    </form>
+
+    <br>
+    <a href="dashboard.html">Back to Dashboard</a>
+
+</body>
+</html>

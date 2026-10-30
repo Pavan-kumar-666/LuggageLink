@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LuggageLink - Add Trip</title>
+</head>
+<body>
+
+    <h1>Trip Management</h1>
+
+    <h2>Register New Bus Trip</h2>
+
+    <form action="TripServlet" method="post">
+
+        <label>Bus Number:</label>
+        <input type="text" name="busNumber" required>
+        <br><br>
+
+        <label>Source:</label>
+        <input type="text" name="source" required>
+        <br><br>
+
+        <label>Destination:</label>
+        <input type="text" name="destination" required>
+        <br><br>
+
+        <label>Journey Date:</label>
+        <input type="date" name="journeyDate" required>
+        <br><br>
+
+        <label>Departure Time:</label>
+        <input type="time" name="departureTime" required>
+        <br><br>
+
+        <button type="submit">Create Trip</button>
+
+    </form>
+
+    <br>
+    <a href="dashboard.html">Back to Dashboard</a>
+
+</body>
+</html>

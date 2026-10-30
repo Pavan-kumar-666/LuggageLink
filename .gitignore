@@ -1,0 +1,14 @@
+# Eclipse settings
+.settings/
+.classpath
+.project
+
+# Generated build files
+build/
+bin/
+
+# Compiled Java files
+*.class
+
+# Logs
+*.log
